@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@mastra/evals": "^1.10.15"
+  }
+}
